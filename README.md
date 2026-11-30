@@ -2,6 +2,7 @@
 
 ## Overview
 This portfolio project showcases my data analytics skills by analyzing Premier League matches from the 2010/11 through 2019/20 seasons.
+
 The goal is to identify trends and patterns in team performance, match outcomes, and how the league has changed throughout the decade.
 
 ## Analysis Questions
@@ -27,18 +28,18 @@ The goal is to identify trends and patterns in team performance, match outcomes,
 - **Tableau:** Data visualization
 
 ## Project Workflow
-1. Collected and inspected the match data for the ten Premier League seasons
-2. Cleaned and combined the data using Python
-3. Loaded the cleaned dataset into a SQLite database
-4. Used SQL queries to answer analysis questions
-5. Exported query results and created visualizations in Tableau
+1. Collected and inspected the match data for the ten Premier League seasons.
+2. Cleaned and combined the data using Python.
+3. Loaded the cleaned dataset into a SQLite database.
+4. Used SQL queries to answer analysis questions.
+5. Exported query results and created visualizations in Tableau.
 
 ## Key Findings
-- **Team Consistency:** Among teams that played all ten seasons, Arsenal was the most consistent team in regards to both points earned and goals scored
-- **Attacking Trends:** Matches stayed relatively similar attacking wise throughout the decade
-- **Winning Statistics:** Winning teams recorded more shots, shots on target, and corners as opposed to the losing teams 
-- **Home-Field Advantage:** Home teams consistently won more often than away teams in every season
-- **Competitiveness:** The points gap between the top and bottom teams widened throughout the decade
+- **Team Consistency:** Among teams that played all ten seasons, Arsenal was the most consistent team in regards to both points earned and goals scored.
+- **Attacking Trends:** Matches stayed relatively similar attacking wise throughout the decade.
+- **Winning Statistics:** Winning teams recorded more shots, shots on target, and corners as opposed to the losing teams.
+- **Home-Field Advantage:** Home teams consistently won more often than away teams in every season.
+- **Competitiveness:** The points gap between the top and bottom teams widened throughout the decade.
 
 ## Repository Contents
 | Folder/File | Contents |
